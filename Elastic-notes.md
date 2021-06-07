@@ -14,3 +14,4 @@
 | - translog <br> - writing guarantees <br> - durability <br> - fsync | https://www.elastic.co/guide/en/elasticsearch/reference/current/index-modules-translog.html |
 | - deletions replaying <br> - shard history retention leases| https://www.elastic.co/guide/en/elasticsearch/reference/current/index-modules-history-retention.html | 
 | - basic write/read model <br> - writing stages <br> - failure handling | https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-replication.html#demoted-primary |
+| | https://www.elastic.co/guide/en/elasticsearch/resiliency/current/index.html |

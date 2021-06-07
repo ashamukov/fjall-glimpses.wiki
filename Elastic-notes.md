@@ -5,6 +5,19 @@
 - `index.translog.durability=async`
   - fsync's each `index.translog.sync_interval`
 
+# Strongest consistency guarantees
+From ES public slack:
+
+> Aleksandr Shamukov <br>
+> Actually, I’m looking for a way to make strongest consistency guarantees, e.g.:
+> - treat indexing request succeed only if all replicas succeed (it is ok to pause indexing on every node problem)
+> - be sure that any locally-node-served read request gets latest state (even if this node is isolated) (given immediate refresh_policy when indexing)
+>
+> David Turner (ES dev) <br>
+> Elasticsearch does not offer these guarantees today
+
+
+
 # Articles quick lookup
 
 | Keywords | Link |
